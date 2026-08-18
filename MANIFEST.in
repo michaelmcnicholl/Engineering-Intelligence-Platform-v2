@@ -1,0 +1,12 @@
+include CONTEXT.md
+include RELEASE.md
+include Dockerfile
+include docker-compose.yml
+include Makefile
+include .env.example
+recursive-include docs *.md
+recursive-include config *
+recursive-include examples *
+recursive-include gitlab *
+recursive-include infra *
+recursive-include scripts *.py *.sh

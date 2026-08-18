@@ -1,0 +1,21 @@
+service_id: demo-payments-authorisation
+owner: payments-platform
+repositories:
+  - payments/authorisation-service
+classification: CONFIDENTIAL
+business_service: card-payments
+allowed_models:
+  - local
+  - enterprise
+prohibited_sources:
+  - production-customer-records
+required_controls:
+  - EC-SECURE-CODING
+  - PCI-DSS
+context_profiles:
+  generation:
+    max_tokens: 16000
+    graph_depth: 1
+  verification:
+    max_tokens: 32000
+    graph_depth: 3
